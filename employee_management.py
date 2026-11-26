@@ -71,9 +71,9 @@ def avg_salary_employee(e,number_of_employee):
     for i in range(number_of_employee):
         s+=e[i]["salary"]
     avg=s/number_of_employee
-    print(f"number of employee : {number_of_employee} \n total payroll :{s:.2f} average salary : {avg:.2f}")
+    print(f"Number of employee : {number_of_employee} \nTotal payroll :{s:.2f} \nAverage salary : {avg:.2f}")
 def delete_employee(e):
-    del_employee=(input("Give me the ID of the employee that i should delete"))
+    del_employee=(input("Give me the ID of the employee that i should delete :"))
     i=0
     x=0
     while(i<len(e)):
@@ -81,6 +81,7 @@ def delete_employee(e):
             del(e[i])
             x=1
             save_employee(e)
+            print(f"\nEmployee{i+1}: {del_employee} was deleted successfully")
             break
         i+=1
     if x==0:
@@ -111,7 +112,7 @@ def rank_employees_based_on_salary(e):
     for i in range(len(e)):
         print(f" employe{i+1}: Name:{e[i]['name']} \n ID: {e[i]['id']} \n Salary: {e[i]['salary']}TND \n")
 def search_employee_by_name(e):
-    name_to_search=(input("Enter employee id to search it"))
+    name_to_search=(input("Enter employee name to search it :"))
     found=0
     i=0
     while(found==0 and i<len(e)):
