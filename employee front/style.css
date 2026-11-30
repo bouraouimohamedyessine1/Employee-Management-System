@@ -1,0 +1,65 @@
+:root{
+    --background:rgb(219, 215, 215) ;
+    --card-color: #ffffff;
+    --text-color: #0d1117;
+    --danger: #dc2626;
+}
+html,body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: var(--background);
+    margin: 0;
+    height: 100%;
+}
+h1{
+    text-align: center;
+}
+header{
+    display: block;
+    
+    
+}
+body{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+main{
+    display: flex;
+    flex: 1;
+    min-height: 0;
+}
+nav{
+    display: inline-block;
+    height: 100%;
+    width: 250px;
+
+}
+iframe{
+    height: 100%;
+    width: 100%;
+}
+main{
+    flex: 1;
+    display: flex;
+    min-height: 0;
+}
+
+a{
+    text-decoration: none;
+    color: var(--text-color);
+}
+ul{
+    
+    list-style-type: none;
+}
+h1{
+    color: #051747;
+
+}
+#nav{
+    font-size: 25px;
+    display: inline-block;
+}
+#nav:hover{
+   transform: scale(1.3);
+}

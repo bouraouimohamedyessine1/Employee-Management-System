@@ -4,21 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Employee_Management_System</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header><h1>Employees</h1></header>
     <div>
         <label for="">Search with ID or name</label>
         <input type="search" placeholder="search...">
-        <a href="formulaire.html" target="_top"><img src="add.png" alt="" width="32" height="35"> </a>
-        <a href="" ><img src="delete.png" alt="" width="32" height="35"> </a>
-        <label for=""> Order</label> <select name="order" id="order"><option value="">default</option><option value="">rank employees based on salary</option></select>
+        <label for=""> Order</label> <select name="order" id="order"><option value="default">default</option><option value="rank">rank employees based on salary</option></select>
         <label for="">Update salary</label><input type="number">
-        <a href="" ><img src="edit.png" alt="" width="32" height="35"> </a>
+        
     </div>
-    <table >
+    <table border="2">
         <thead>
             <tr>
+            <th><a href="" ><img src="edit.png" alt="" width="32" height="35"> </a><a href="" ><img src="delete.png" alt="" width="32" height="35"> </a></th>
             <th>ID</th>
             <th>Name</th>
             <th>Age</th>
@@ -27,7 +27,7 @@
         </thead>
         <tbody>
             <tr>
-                
+                <td><input type="checkbox"></td>
                 <td>15372337</td>
                 <td>ahmed</td>
                 <td>20</td>
@@ -36,6 +36,7 @@
 
         </tbody>
     </table>
+    <div align="center"><a href="formulaire.html"><img src="add.png" alt="" width="32" height="35"> </a></div>
         
     <div>
             <h3>Total salary</h3><h3>Average salary</h3>  <h3>Max salary</h3>
